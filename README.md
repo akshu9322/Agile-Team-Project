@@ -18,24 +18,39 @@ The system reduces manual paperwork and makes student information management eas
 5. Main Features
    
 •	Admin Login
+
 •	Add New Student
+
 •	View Student Details
+
 •	Update Student Information
+
 •	Delete Student Records
+
 •	Search Students
+
 7. Technologies Used
+   
 •	Frontend: HTML, CSS, JavaScript
+
 •	Backend: PHP
+
 •	Database: MySQL
+
 •	Version Control: Git and GitHub
-8. Team Members
+
+9. Team Members
+    
 Sr. No.	Name	Role
-1	Student 1	Team Leader
-2	Student 2	Frontend Developer
-3	Student 3	Backend Developer
-4	Student 4	Database Developer
-5	Student 5	Tester
-9. Project Structure
+
+1	Samidha	Team Leader
+2	Pranali	Frontend Developer
+3	Trupti	Backend Developer
+4	Pragati	Database Developer
+5	Rutuja	Tester
+
+11. Project Structure
+    
 Student-Management-System/
 │
 ├── index.html
@@ -50,24 +65,45 @@ Student-Management-System/
 │   └── database.php
 ├── README.md
 └── .gitignore
-10. Agile Development Approach
+
+13. Agile Development Approach
+    
 The project will be developed using Agile methodology.
+
 •	Sprint 1: Requirement collection and UI design.
+
 •	Sprint 2: Student registration and login.
+
 •	Sprint 3: Student record management.
+
 •	Sprint 4: Testing and bug fixing.
-11. How to Run the Project
+
+15. How to Run the Project
+    
 1.	Clone the GitHub repository.
-2.	Install XAMPP.
-3.	Place the project folder inside the htdocs directory.
-4.	Start Apache and MySQL.
-5.	Configure the database connection.
-6.	Open the application in a browser.
-10. Future Enhancements
+   
+3.	Install XAMPP.
+   
+5.	Place the project folder inside the htdocs directory.
+   
+7.	Start Apache and MySQL.
+   
+9.	Configure the database connection.
+    
+11.	Open the application in a browser.
+    
+13. Future Enhancements
+    
 •	Student Attendance Management
+
 •	Report Generation
+
 •	Student Performance Tracking
-11. Repository
+
+15. Repository
+    
 This repository contains the source code and documentation of the Student Management System.
+
 Project Type: Web Application
+
 Subject: Agile Process
